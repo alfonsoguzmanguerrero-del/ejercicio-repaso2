@@ -1,2 +1,3 @@
 Ejercicio de repaso
 Commit número 2
+Descartar cambios después del git add
